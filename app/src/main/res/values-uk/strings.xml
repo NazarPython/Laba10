@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Адаптивні Нотатки</string>
+    <string name="back">Назад</string>
+    <string name="notes_list">Нотатки</string>
+</resources>
